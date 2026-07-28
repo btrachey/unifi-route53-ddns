@@ -1,9 +1,10 @@
 terraform {
 
   backend "s3" {
-    bucket = "estubbs-terraformstate"
+    bucket = "btrachey-terraformstate"
     region = "us-east-1"
     key    = "unifi-route53-ddns"
+    profile = "personal"
   }
 
   required_providers {
@@ -20,6 +21,8 @@ terraform {
 
 provider "aws" {
   region = var.region
+
+  profile = "personal"
 
   default_tags {
     tags = var.common_tags

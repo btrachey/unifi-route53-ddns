@@ -1,0 +1,324 @@
+{
+  "HostedZones": [
+    {
+      "Id": "/hostedzone/Z2QMPGL0525346",
+      "Name": "brianwtracey.com.",
+      "CallerReference": "RISWorkflow-RD:55e27129-7210-46b5-b192-2d5d0a981ca7",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 17
+    },
+    {
+      "Id": "/hostedzone/Z248R4ESLOCXX6",
+      "Name": "sterling-trio.com.",
+      "CallerReference": "RISWorkflow-RD:9efb2b99-0513-480a-9135-66f110dfbcad",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 3
+    },
+    {
+      "Id": "/hostedzone/Z00860872X2RGAL6TURFD",
+      "Name": "grenadilastudios.com.",
+      "CallerReference": "RISWorkflow-RD:ce869214-99d3-434f-9b03-5ff0749a0a9d",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 2
+    },
+    {
+      "Id": "/hostedzone/Z0020891M69HX9K34YGZ",
+      "Name": "re-teach.me.",
+      "CallerReference": "RISWorkflow-RD:18add8a7-a044-46c4-844b-0258d373c4c7",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 3
+    },
+    {
+      "Id": "/hostedzone/Z06331142JDQB3NUFG1WQ",
+      "Name": "brianisafancyboy.com.",
+      "CallerReference": "RISWorkflow-RD:c6799245-5a8c-49ad-b8b6-494a60578413",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 3
+    },
+    {
+      "Id": "/hostedzone/Z05827272HYGPRZJG1HZT",
+      "Name": "classicalmusicunmasked.com.",
+      "CallerReference": "RISWorkflow-RD:cbb1416b-f871-489a-b177-d2cc60f7a97f",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 2
+    },
+    {
+      "Id": "/hostedzone/Z08770931SY2GRY76YIW4",
+      "Name": "tail-tones.com.",
+      "CallerReference": "RISWorkflow-RD:b62df89c-d094-4996-9353-de1febaeea05",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 2
+    },
+    {
+      "Id": "/hostedzone/Z01390602JPVXUUZVDTFY",
+      "Name": "muzk.sh.",
+      "CallerReference": "RISWorkflow-RD:27039b99-d65c-4122-8c6e-17583eba3e9a",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 2
+    },
+    {
+      "Id": "/hostedzone/Z01319743NITGXCDE4TRX",
+      "Name": "tequilagun.computer.",
+      "CallerReference": "RISWorkflow-RD:f1e39e62-cdc8-42a9-8887-243d3b53a3f7",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 2
+    },
+    {
+      "Id": "/hostedzone/Z037281214NXPKUY78GFW",
+      "Name": "grenadila-studio.com.",
+      "CallerReference": "RISWorkflow-RD:026ed5fb-710b-4bfb-bcfa-6ee42301b2f5",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 2
+    },
+    {
+      "Id": "/hostedzone/Z07946413ML7ETC1KGMR4",
+      "Name": "voteretain.com.",
+      "CallerReference": "RISWorkflow-RD:f47b8db6-f08c-4678-91da-245a2378c168",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 5
+    },
+    {
+      "Id": "/hostedzone/Z080170132AS11R0DFEHN",
+      "Name": "keep-pa-supreme.com.",
+      "CallerReference": "RISWorkflow-RD:1feab03d-9a2f-4680-8aef-2bf64c894783",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 2
+    },
+    {
+      "Id": "/hostedzone/Z04083233L6JWNX6MQ3LD",
+      "Name": "classical-music-unmasked.com.",
+      "CallerReference": "RISWorkflow-RD:21ff0d19-4b8e-4dd4-968a-a508d834111e",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 2
+    },
+    {
+      "Id": "/hostedzone/Z0200811AHECPA3Y3EW6",
+      "Name": "btrachey.com.",
+      "CallerReference": "RISWorkflow-RD:3d0ddf82-eb37-4eaa-95ba-c09f57598e34",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 2
+    },
+    {
+      "Id": "/hostedzone/Z101238321K59EECR0UN1",
+      "Name": "muzk.today.",
+      "CallerReference": "RISWorkflow-RD:d3bad1c0-2e89-4073-9b48-65b2f12df1e5",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 2
+    },
+    {
+      "Id": "/hostedzone/Z01118921RYRVTUG2VPOJ",
+      "Name": "grenadila-studios.com.",
+      "CallerReference": "RISWorkflow-RD:411f8f11-70a8-415e-9cc9-0986280a90a2",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 2
+    },
+    {
+      "Id": "/hostedzone/Z055097838D2MSMJQB7JC",
+      "Name": "retain-pa.com.",
+      "CallerReference": "RISWorkflow-RD:db06ee8d-a6b4-4897-bea8-be4043ab2167",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 2
+    },
+    {
+      "Id": "/hostedzone/Z0853384MYSHD5N1HMFE",
+      "Name": "bwt.sh.",
+      "CallerReference": "RISWorkflow-RD:c4029f60-67b4-4dc0-9790-922a4578056e",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 5
+    },
+    {
+      "Id": "/hostedzone/Z02858012IOCC162ITO7M",
+      "Name": "no-rights.com.",
+      "CallerReference": "RISWorkflow-RD:7c203f32-b63e-40ec-b45f-c54af97d201b",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 2
+    },
+    {
+      "Id": "/hostedzone/Z030613316X5CBEHTT1",
+      "Name": "dobothpartiessuck.com.",
+      "CallerReference": "RISWorkflow-RD:14a79e6b-c6c2-4dfc-88cc-5ad547574c19",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 6
+    },
+    {
+      "Id": "/hostedzone/Z01897022BPVHOXEEL78E",
+      "Name": "grenadillastudios.com.",
+      "CallerReference": "RISWorkflow-RD:f63fad36-40ce-4c9f-910b-1d8a39662ea6",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 3
+    },
+    {
+      "Id": "/hostedzone/Z0196159OOIW458GTGQ7",
+      "Name": "grenadilla-studios.com.",
+      "CallerReference": "RISWorkflow-RD:9b88391e-fab3-46d7-a943-2c7bb61ed64d",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 5
+    },
+    {
+      "Id": "/hostedzone/Z00274171MWQFPP6PNOT",
+      "Name": "thetraceyfamily.com.",
+      "CallerReference": "RISWorkflow-RD:c33256ac-746c-4f24-a9ce-27ea60b9ccdc",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 12
+    },
+    {
+      "Id": "/hostedzone/Z0614444172W0CGIXUWM3",
+      "Name": "grenadillastudio.com.",
+      "CallerReference": "RISWorkflow-RD:9d38f7ee-b179-44ad-bf18-d0d3ba1fa9e7",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 2
+    },
+    {
+      "Id": "/hostedzone/Z062034229C6NVHW6RATN",
+      "Name": "gdla.io.",
+      "CallerReference": "RISWorkflow-RD:c85a7a0c-763b-4f3b-9238-22546087eb64",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 6
+    },
+    {
+      "Id": "/hostedzone/Z04795041MMH0QHO8RW1T",
+      "Name": "keeppasupreme.com.",
+      "CallerReference": "RISWorkflow-RD:a97ec7d0-f146-4a34-9698-44d9a36c5828",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 2
+    },
+    {
+      "Id": "/hostedzone/Z05029911LN05A5SYMVLV",
+      "Name": "vote-retain.com.",
+      "CallerReference": "RISWorkflow-RD:210430dd-7825-41e0-81f6-5bdaf3b44f55",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 5
+    },
+    {
+      "Id": "/hostedzone/Z00888888B7VESU3XJ2H",
+      "Name": "tailtones.com.",
+      "CallerReference": "RISWorkflow-RD:d2eea781-e745-4f95-b9e1-44e306c706cf",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 2
+    },
+    {
+      "Id": "/hostedzone/Z02413332N42CGHCIOO91",
+      "Name": "screwingyou.today.",
+      "CallerReference": "RISWorkflow-RD:bcb10cd5-1010-4778-83fb-b1da282158f0",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 5
+    },
+    {
+      "Id": "/hostedzone/Z05557336LLZS2Q454LA",
+      "Name": "grenadilla-studio.com.",
+      "CallerReference": "RISWorkflow-RD:422b9438-cb49-4cf1-a3c5-b129e078bb64",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 2
+    },
+    {
+      "Id": "/hostedzone/Z0554676EY1IH4ZI573",
+      "Name": "grenadilastudio.com.",
+      "CallerReference": "RISWorkflow-RD:a14adce4-1b07-4b99-8535-dffb5a27d005",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 2
+    },
+    {
+      "Id": "/hostedzone/Z00377861PTR27IOP9IIH",
+      "Name": "retainpa.com.",
+      "CallerReference": "RISWorkflow-RD:e5fd23fc-56a1-4286-80e6-d1606a340b23",
+      "Config": {
+        "Comment": "HostedZone created by Route53 Registrar",
+        "PrivateZone": false
+      },
+      "ResourceRecordSetCount": 2
+    }
+  ]
+}
