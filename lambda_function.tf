@@ -5,11 +5,11 @@ data "archive_file" "lambda" {
   output_file_mode = "0666"
 }
 
-resource "aws_lambda_function" "unifi_route53_ddns" {
+resource "aws_lambda_function" "unifi_route53_ddns_303willow" {
   architectures = ["arm64"]
 
   filename      = "lambda_unifi_route53_ddns_function_payload.zip"
-  function_name = "unifi_route53_ddns"
+  function_name = "unifi_route53_ddns_303willow"
   role          = aws_iam_role.iam_for_lambda.arn
   handler       = "index.handler"
 
@@ -27,7 +27,7 @@ resource "aws_lambda_function" "unifi_route53_ddns" {
 
 resource "aws_lambda_function_url" "lambda_url" {
   authorization_type = "NONE"
-  function_name = aws_lambda_function.unifi_route53_ddns.function_name
+  function_name = aws_lambda_function.unifi_route53_ddns_303willow.function_name
 }
 
 output "aws_lambda_function_url" {

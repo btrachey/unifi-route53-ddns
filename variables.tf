@@ -1,10 +1,5 @@
 variable "common_tags" {
   type = map(string)
-  default = {
-    "Name"               = "unifi-route53-ddns",
-    "RootModuleSource"   = "https://github.com/estubbs/unifi-route53-ddns.git"
-    "DeploymentType"     = "terraform"
-  }
 }
 
 variable "region" {

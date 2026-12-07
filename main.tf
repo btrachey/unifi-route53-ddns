@@ -3,7 +3,7 @@ terraform {
   backend "s3" {
     bucket = "btrachey-terraformstate"
     region = "us-east-1"
-    key    = "unifi-route53-ddns"
+    key    = "unifi-route53-ddns-303willow"
     profile = "personal"
   }
 
